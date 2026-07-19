@@ -1,0 +1,8 @@
+{
+  "name": "balancer-v3-ops",
+  "description": "Balancer V3 agent cast runbooks: vault reads, router swaps, liquidity",
+  "version": "0.1.0",
+  "author": {
+    "name": "cyotee"
+  }
+}
