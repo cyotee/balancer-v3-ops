@@ -1,0 +1,23 @@
+{
+  "name": "balancer-v3-ops",
+  "version": "0.1.0",
+  "description": "Balancer V3 agent cast runbooks: vault reads, router swaps, liquidity",
+  "author": {
+    "name": "cyotee"
+  },
+  "keywords": [
+    "balancer",
+    "v3",
+    "swap",
+    "cast",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "balancer-v3-ops",
+    "shortDescription": "Balancer V3 agent cast runbooks: vault reads, router swaps, liquidity",
+    "longDescription": "Balancer V3 agent cast runbooks: vault reads, router swaps, liquidity",
+    "category": "Defi",
+    "developerName": "cyotee"
+  }
+}
